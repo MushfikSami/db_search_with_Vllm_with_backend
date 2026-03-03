@@ -1,0 +1,7 @@
+streamlit 
+openai 
+fastapi 
+langchain-openai
+requests
+pydantic 
+bentoml
