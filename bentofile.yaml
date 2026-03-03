@@ -1,0 +1,14 @@
+service: "backend:SqlService"  # Path to your service
+labels:
+  owner: student_admin
+  stage: dev
+include:
+  - "*.py"           # Include all python files (backend, prompt, etc)
+  - "students.db"    # Include your database
+python:
+  packages:
+    - bentoml
+    - fastapi
+    - langchain-openai
+    - pydantic
+    
