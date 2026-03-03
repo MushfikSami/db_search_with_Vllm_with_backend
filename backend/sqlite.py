@@ -2,7 +2,7 @@ import sqlite3
 import random
 
 # Connect to database
-conn = sqlite3.connect('students.db')
+conn = sqlite3.connect('../data/students.db')
 cursor = conn.cursor()
 
 # Create table
